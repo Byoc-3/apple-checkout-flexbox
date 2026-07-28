@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Shop Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page">
+    <div class="checkout-card">
+
+      <header class="checkout-header">
+        <h1 class="checkout-header__title">Checkout</h1>
+        <span class="items-badge">3 ITEMS</span>
+      </header>
+
+      <div class="checkout-body">
+
+        <section class="summary" aria-label="Order summary">
+          <ul class="product-list">
+
+            <li class="product-item">
+              <img class="product-thumb" src="https://images.unsplash.com/photo-1592286927505-1def25115558?w=100&h=100&fit=crop" alt="Gold iPhone 12 Pro">
+              <div class="product-info">
+                <p class="product-name">iPhone 12 Pro</p>
+                <p class="product-variant">Golden</p>
+              </div>
+              <p class="product-qty">x 1</p>
+              <p class="product-price">$999.00</p>
+              <button class="remove-btn" type="button" aria-label="Remove iPhone 12 Pro from cart">&times;</button>
+            </li>
+
+            <li class="product-item">
+              <img class="product-thumb" src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=100&h=100&fit=crop" alt="Blue Apple Watch">
+              <div class="product-info">
+                <p class="product-name">Apple Watch</p>
+                <p class="product-variant">Blue</p>
+              </div>
+              <p class="product-qty">x 1</p>
+              <p class="product-price">$399.00</p>
+              <button class="remove-btn" type="button" aria-label="Remove Apple Watch from cart">&times;</button>
+            </li>
+
+            <li class="product-item">
+              <img class="product-thumb" src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=100&h=100&fit=crop" alt="Green iMac">
+              <div class="product-info">
+                <p class="product-name">iMac</p>
+                <p class="product-variant">Green</p>
+              </div>
+              <p class="product-qty">x 1</p>
+              <p class="product-price">$1199.00</p>
+              <button class="remove-btn" type="button" aria-label="Remove iMac from cart">&times;</button>
+            </li>
+
+          </ul>
+
+          <div class="coupon-row">
+            <label for="coupon" class="visually-hidden">Coupon code</label>
+            <input class="coupon-input" type="text" id="coupon" name="coupon" placeholder="Enter coupon code">
+            <button class="apply-btn" type="button">Apply Coupon</button>
+          </div>
+
+          <dl class="totals">
+            <div class="totals-row">
+              <dt>Sub total</dt>
+              <dd>$2597.00</dd>
+            </div>
+            <div class="totals-row">
+              <dt>Tax</dt>
+              <dd>$623.28</dd>
+            </div>
+            <div class="totals-row totals-row--total">
+              <dt>Total</dt>
+              <dd>$3220.28</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="contact" aria-label="Contact information">
+          <h2 class="contact__title">Contact Information</h2>
+
+          <form class="contact-form">
+            <label for="fullname">First &amp; Last name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter first & last name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter email address" required>
+
+            <label for="country">Country</label>
+            <select id="country" name="country" required>
+              <option value="finland">Finland</option>
+              <option value="nigeria">Nigeria</option>
+              <option value="usa">United States</option>
+              <option value="uk">United Kingdom</option>
+              <option value="germany">Germany</option>
+              <option value="canada">Canada</option>
+            </select>
+
+            <button type="submit" class="checkout-btn">Checkout</button>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
